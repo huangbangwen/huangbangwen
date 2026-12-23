@@ -4,9 +4,10 @@
 
 # 👋 &nbsp;Hi there
 
-I'm Cyris, a self-taught senior full-stack developer in New Zealand with 17 years of shipping software for award-winning campaigns, NZ enterprises and email marketing. I run [Sudolabs](https://sudolabs.nz), building custom web apps and automations.
+我是黄邦文，23岁，一名科班出身的二本计算机+自主钻研新技术的全栈开发者，有一年的RAG开发经验
 
-These days most of my open-source work is tooling for AI agents: keeping them running, letting them reach you, seeing what they've changed, and keeping the bots out of your repos and your replies. Outside of that it's home labs, home automation and 3D printing.
+如今我的开源工作大多是面向 AI agent 的工具，具体包括：RAG智能问答系统，Agent工具开发。
+
 
 &nbsp;
 
