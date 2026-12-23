@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="t">
-  <title id="t">Hey, I'm Cyris. Full-stack developer in New Zealand, building tools for AI agents at Sudolabs.</title>
+  <title id="t">Hey, I'm 黄邦文. Full-stack developer in New Zealand, building tools for AI agents at Sudolabs.</title>
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
@@ -65,7 +65,7 @@
   </g>
 
   <g class="rise r2">
-    <text x="46" y="158" class="sans" font-size="64" font-weight="700" letter-spacing="-2" fill="url(#name)">Hey, I'm Cyris.</text>
+    <text x="46" y="158" class="sans" font-size="64" font-weight="700" letter-spacing="-2" fill="url(#name)">Hey, I'm 黄邦文.</text>
   </g>
 
   <g class="rise r3 mono" font-size="20">
@@ -90,5 +90,5 @@
     </g>
   </g></g>
 
-  <text x="912" y="282" text-anchor="end" class="mono" font-size="13" fill="#71717a">github.com/CyrisXD</text>
+  <text x="912" y="282" text-anchor="end" class="mono" font-size="13" fill="#71717a">github.com/黄邦文</text>
 </svg>
